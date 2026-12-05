@@ -1,0 +1,25 @@
+{
+  "name": "3b1b-explainer-v2",
+  "version": "2.0.0",
+  "private": true,
+  "description": "我的学科AI大脑 科普短视频 v2（横屏 120s · 8 镜 · Remotion 代码驱动）",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "compositions": "remotion compositions src/index.ts",
+    "render": "remotion render ExplainerVideo out/explainer.mp4 --codec=h264 --crf=18 --concurrency=4",
+    "render:novoice": "remotion render ExplainerVideoNoVoice out/explainer-no-voice.mp4 --codec=h264 --crf=18 --concurrency=4",
+    "srt": "python3 scripts/gen_srt.py"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.545",
+    "@remotion/renderer": "4.0.545",
+    "react": "19.0.0",
+    "react-dom": "19.0.0",
+    "remotion": "4.0.545"
+  },
+  "devDependencies": {
+    "@types/react": "19.0.0",
+    "typescript": "5.6.3"
+  }
+}

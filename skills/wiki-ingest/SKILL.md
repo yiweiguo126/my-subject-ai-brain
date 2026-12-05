@@ -39,11 +39,11 @@ description: 消化课件 md。当学生说「导入 / ingest」、把新的 .md
 ```json
 {
   "sources": {
-    "raw/{课程名}/L1-主题.md": {
+    "raw/{课程名}/任意主题.md": {
       "hash": "md5值",
       "course": "{course_name}",
       "ingested_at": "YYYY-MM-DD",
-      "pages_created": ["wiki/sources/L1.md"],
+      "pages_created": ["wiki/sources/任意主题.md"],
       "concepts_created": ["Example-Concept"],
       "concepts_updated": [],
       "goals": "{my_goal}"

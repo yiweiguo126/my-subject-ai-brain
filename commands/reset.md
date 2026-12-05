@@ -19,7 +19,7 @@
 | 经学生确认后，把 `config.md` 的 `course_name` / `subject_hint` 置空 | 覆盖 `config.md` 的其他字段，或重写整个文件 |
 | 清空 `Home.md` 静态清单 | 删除 `Home.md` 的两对 `TEMPLATE:START/END` 标记及其区块 |
 | 按清单处理说明层里标注为「可选演示样例」的学科内容 | 改动 `skills/`、`commands/`、`AGENTS.md`、`VERSION` |
-| 保留 `docs/FAQ.md`「测试与清理」节 C 组列明的文件 | 删除 `docs/本馆资源获取指南.md`、`docs/图书馆资源服务指南.md`、`docs/多课程使用说明.md` |
+| 保留 `docs/FAQ.md`「测试与清理」节 C 组列明的文件 | 删除 `docs/多课程使用说明.md` 等使用说明文件 |
 
 ## 流程
 

@@ -1,0 +1,125 @@
+{
+  "meta": {
+    "title": "给学生一个跟着课程长大的个人知识库",
+    "fps": 30,
+    "durationInFrames": 3600,
+    "note": "文案单一真相源。改字幕/旁白只改本文件。"
+  },
+  "scenes": [
+    {
+      "id": "cold-open",
+      "name": "痛点开场",
+      "start": 0,
+      "end": 300,
+      "voiceover": "同一个班，同一份课件。一学期后，有人把知识连成网，有人只剩一堆散点。差别在哪？"
+    },
+    {
+      "id": "origin",
+      "name": "来源脉络",
+      "start": 300,
+      "end": 810,
+      "voiceover": "项目来源很清楚。Karpathy 的 LLM Wiki，让模型持续编译 Markdown 个人知识库。开源项目 student-llm-wiki 把它做出来。改成自主学习的个人知识库。"
+    },
+    {
+      "id": "thesis",
+      "name": "核心主张",
+      "start": 810,
+      "end": 1170,
+      "voiceover": "一句话：给学生一个跟着课程长大的个人知识库，让 AI 从零散问答工具，变成他构建知识体系的助手。"
+    },
+    {
+      "id": "three-layers",
+      "name": "三层架构",
+      "start": 1170,
+      "end": 1650,
+      "voiceover": "学生拿到的是一个文件夹。raw 放课件，只读；wiki 是 AI 编译的个人知识；skills 是统一规则。三条边界：不收笔记，不比较，不排名。"
+    },
+    {
+      "id": "compile",
+      "name": "AI 编译",
+      "start": 1650,
+      "end": 2070,
+      "voiceover": "每讲课件先转成 md，放进 raw。学生说导入，AI 先提炼要点，学生确认后才生成来源页和概念页。AI 只编译，不改原课件；每条结论都能追回原始材料。"
+    },
+    {
+      "id": "understanding",
+      "name": "学生自主理解",
+      "start": 2070,
+      "end": 2550,
+      "voiceover": "AI 编译出的概念页只是骨架，不是答案。理解要学生在预习、复习里自己写进去。没写到的，AI 不补、不猜、不联网，只记成待核实疑问，自行查证。掌握度也只在作答后更新。"
+    },
+    {
+      "id": "growth",
+      "name": "脑回路生长",
+      "start": 2550,
+      "end": 3150,
+      "voiceover": "一学期用下来，看这张脑回路生长图。这里是演示数据，不是真实学生记录。课程长出来源和概念，复习、预习、实践长出衍生页。每人学习的成果不同，长出的形状就不同。"
+    },
+    {
+      "id": "finale",
+      "name": "自主与口号",
+      "start": 3150,
+      "end": 3600,
+      "voiceover": "材料自己选，知识自己长，学到的都是你的。同一间教室，长出不一样的学科AI大脑。"
+    }
+  ],
+  "layers": [
+    {
+      "tag": "LAYER 1 · RAW",
+      "title": "只读课件",
+      "desc": "学生放入，AI 永不修改",
+      "color": "muted"
+    },
+    {
+      "tag": "LAYER 2 · WIKI",
+      "title": "个人知识",
+      "desc": "AI 编译，只属于这个学生",
+      "color": "primary"
+    },
+    {
+      "tag": "LAYER 3 · SKILLS",
+      "title": "操作规则",
+      "desc": "一套统一规则，换课不改底座",
+      "color": "accent"
+    }
+  ],
+  "boundaries": ["不收笔记", "不比较", "不排名"],
+  "captions": [
+    { "text": "同一个班，同一份课件。", "start": 8, "end": 100 },
+    { "text": "一学期后，知识为什么长得不一样？", "start": 110, "end": 295 },
+
+    { "text": "Karpathy 的 LLM Wiki：持续编译个人知识库。", "start": 308, "end": 500 },
+    { "text": "开源实现 student-llm-wiki。", "start": 510, "end": 650 },
+    { "text": "本项目：面向学习者的个人知识库。", "start": 660, "end": 805 },
+
+    { "text": "给学生一个跟着课程长大的个人知识库，", "start": 818, "end": 990 },
+    { "text": "让 AI 从零散问答工具，", "start": 1000, "end": 1080 },
+    { "text": "变成他构建知识体系的助手。", "start": 1090, "end": 1165, "highlight": "构建知识体系的助手" },
+
+    { "text": "学生拿到的是一个文件夹，", "start": 1178, "end": 1300 },
+    { "text": "不是一套要安装的软件。", "start": 1310, "end": 1400 },
+    { "text": "raw 只读课件 · wiki 个人知识 · skills 统一规则", "start": 1410, "end": 1540 },
+    { "text": "不收笔记，不比较，不排名。", "start": 1550, "end": 1645, "highlight": "不收笔记，不比较，不排名" },
+
+    { "text": "课件转成 md，放进 raw。", "start": 1658, "end": 1770 },
+    { "text": "AI 先给要点，学生确认后才入库。", "start": 1780, "end": 1910, "highlight": "学生确认后" },
+    { "text": "来源页和概念页，结论可追回原文。", "start": 1920, "end": 2065, "highlight": "追回原文" },
+
+    { "text": "AI 编译出的是骨架，不是答案。", "start": 2078, "end": 2210, "highlight": "不是答案" },
+    { "text": "理解由学生在预习、复习里自己写。", "start": 2220, "end": 2370, "highlight": "自己写" },
+    { "text": "没写到的：不补、不猜、不联网。", "start": 2380, "end": 2460, "highlight": "不补、不猜、不联网" },
+    { "text": "掌握度只在学生作答后更新。", "start": 2470, "end": 2545 },
+
+    { "text": "下面是演示数据，不是真实学生记录。", "start": 2558, "end": 2720 },
+    { "text": "主干 → 来源 → 概念 → 衍生，跟着课程长。", "start": 2730, "end": 2880 },
+    { "text": "八个第一次，逐个点亮。", "start": 2890, "end": 2990 },
+    { "text": "每人学习的成果不同，长出的形状就不同。", "start": 3000, "end": 3145, "highlight": "学习的成果不同" },
+
+    { "text": "材料自己选，知识自己长。", "start": 3158, "end": 3310, "highlight": "知识自己长" },
+    { "text": "同一间教室，长出不一样的学科AI大脑。", "start": 3320, "end": 3595, "highlight": "不一样的学科AI大脑" }
+  ],
+  "signature": [
+    "预习 · 实践技能：易卫国（原创）",
+    "基于 student-llm-wiki（MIT）· 我的学科AI大脑 v3.00"
+  ]
+}

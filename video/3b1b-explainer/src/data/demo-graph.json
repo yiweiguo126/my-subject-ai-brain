@@ -1,0 +1,51 @@
+{
+  "schema": "dashboard-data/v2",
+  "note": "结构示意 · 零学科占位数据，不是你的知识库。抄自 脑回路生长图.html makeDemo()。",
+  "timeline": [
+    { "date": "2026-01-05", "type": "init", "label": "初始化", "note": "填课程名、语言与目标。大脑有了一根主干。" },
+    { "date": "2026-01-12", "type": "ingest", "label": "导入第 1 份课件", "note": "来源 1 落地，长出概念 A 与概念 B。" },
+    { "date": "2026-01-26", "type": "ingest", "label": "导入第 2 份课件", "note": "来源 2 落地，新增概念 C、D。" },
+    { "date": "2026-02-09", "type": "review", "label": "复习 概念 A", "note": "学生自己作答并确认后，概念 A 的掌握度才变化。" },
+    { "date": "2026-02-23", "type": "preview", "label": "预习 第 1 轮", "note": "长出一条预习轨迹，只沉淀学生本人的理解。" },
+    { "date": "2026-03-02", "type": "practice", "label": "实践 第 1 轮", "note": "长出一条实践记录；课件外的排查思路仍只留在实践页。" },
+    { "date": "2026-03-09", "type": "connection", "label": "登记概念间连接", "note": "材料明确写出两份材料之间的关联，登记到 connections-log。" },
+    { "date": "2026-03-16", "type": "exam", "label": "出题 第 1 组", "note": "按个人薄弱概念生成练习题，不附答案。" }
+  ],
+  "graph": {
+    "nodes": [
+      { "id": "course", "type": "course", "label": "课程", "at": "2026-01-05", "ref": "config.md" },
+      { "id": "s1", "type": "source", "label": "来源 1", "at": "2026-01-12", "ref": "wiki/sources/" },
+      { "id": "s2", "type": "source", "label": "来源 2", "at": "2026-01-26", "ref": "wiki/sources/" },
+      { "id": "cA", "type": "concept", "label": "概念 A", "at": "2026-01-12", "confidence": "high", "ref": "wiki/concepts/" },
+      { "id": "cB", "type": "concept", "label": "概念 B", "at": "2026-01-12", "confidence": "low", "ref": "wiki/concepts/" },
+      { "id": "cC", "type": "concept", "label": "概念 C", "at": "2026-01-26", "confidence": "medium", "ref": "wiki/concepts/" },
+      { "id": "cD", "type": "concept", "label": "概念 D", "at": "2026-01-26", "confidence": "low", "ref": "wiki/concepts/" },
+      { "id": "p1", "type": "preview", "label": "预习轨迹 1", "at": "2026-02-23", "ref": "wiki/preview/" },
+      { "id": "p2", "type": "practice", "label": "实践记录 1", "at": "2026-03-02", "ref": "wiki/practice/" },
+      { "id": "p3", "type": "exam", "label": "练习题 1", "at": "2026-03-16", "ref": "wiki/exam-prep/" }
+    ],
+    "edges": [
+      { "from": "course", "to": "s1", "at": "2026-01-12", "kind": "derived" },
+      { "from": "course", "to": "s2", "at": "2026-01-26", "kind": "derived" },
+      { "from": "s1", "to": "cA", "at": "2026-01-12", "kind": "derived" },
+      { "from": "s1", "to": "cB", "at": "2026-01-12", "kind": "derived" },
+      { "from": "s2", "to": "cC", "at": "2026-01-26", "kind": "derived" },
+      { "from": "s2", "to": "cD", "at": "2026-01-26", "kind": "derived" },
+      { "from": "cA", "to": "p1", "at": "2026-02-23", "kind": "derived" },
+      { "from": "cC", "to": "p2", "at": "2026-03-02", "kind": "derived" },
+      { "from": "cB", "to": "p3", "at": "2026-03-16", "kind": "derived" },
+      { "from": "cA", "to": "cC", "at": "2026-03-09", "kind": "link" }
+    ]
+  },
+  "milestones": [
+    { "key": "init", "label": "立项", "achieved": true, "at": "2026-01-05" },
+    { "key": "first_source", "label": "第一份课件", "achieved": true, "at": "2026-01-12" },
+    { "key": "first_concept", "label": "第一个概念", "achieved": true, "at": "2026-01-12" },
+    { "key": "first_review", "label": "第一次复习", "achieved": true, "at": "2026-02-09" },
+    { "key": "first_connection", "label": "第一次连接", "achieved": true, "at": "2026-03-09" },
+    { "key": "first_preview", "label": "第一次预习", "achieved": true, "at": "2026-02-23" },
+    { "key": "first_practice", "label": "第一次实践", "achieved": true, "at": "2026-03-02" },
+    { "key": "first_exam", "label": "第一套题", "achieved": true, "at": "2026-03-16" }
+  ],
+  "coverage": { "low": 2, "medium": 1, "high": 1, "unreviewed": 0 }
+}

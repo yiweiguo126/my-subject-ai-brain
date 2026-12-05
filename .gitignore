@@ -3,3 +3,13 @@
 design-demos/
 *.zip
 __pycache__/
+# video：只入库可追溯的源码文本，排除依赖与渲染产物
+video/**/node_modules/
+video/**/.cache/
+video/**/out/
+video/**/*.wav
+video/**/*.aiff
+video/**/*.mp4
+video/**/*.png
+video/**/*.jpg
+video/**/*.jpeg
