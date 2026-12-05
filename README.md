@@ -123,8 +123,8 @@
 
 ## 版本与来源
 
-v3.00 · MIT · 起点 `IssacW228/student-llm-wiki`
+v3.10 · MIT · 起点 `IssacW228/student-llm-wiki`
 详见 `CHANGELOG.md`、`ATTRIBUTION.md`、`LICENSE`。
 需要与新版底座同步时按 `docs/升级指南.md` 自行升级；升级只换底座，不动你的笔记。
 
-> **获取**：本项目的 `Releases` 页提供带版本号的 ZIP（如 `我的学科AI大脑_v3.00.zip`）与 SHA-256 校验值，源码在 `main` 分支。学生用 ZIP 解压后说中文口令即可使用，**无需 Git、无需命令行**。
+> **获取**：本项目的 `Releases` 页提供带版本号的 ZIP（如 `我的学科AI大脑_v3.10.zip`）与 SHA-256 校验值，源码在 `main` 分支。学生用 ZIP 解压后说中文口令即可使用，**无需 Git、无需命令行**。

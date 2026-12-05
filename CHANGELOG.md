@@ -5,6 +5,16 @@
 
 > 阅读提示：v3.00 之前的段落是历史版本记录，其中出现的教师、图书馆、馆员、投稿、发放、试点等描述是**当时的设计，已不代表当前项目**。当前规则以 `AGENTS.md` 与 `README.md` 为准。
 
+## v3.10 — 2026-12-05（三大能力落地：提出好问题、对答案做判断、整合进自己的结构）
+
+- 理论支撑：新增 `docs/理论基础与方法论.md`，把 11 条硬规则与各命令逐条对应到学习科学与知识管理研究（SRL、测试效应、间隔效应、合意困难、生成效应、Zettelkasten、认知负荷、脚手架、掌握学习、交错练习、经验学习圈），并写明项目定位声明
+- 预习（`skills/preview/SKILL.md`、`commands/preview.md`）：收尾固定加「学生自写疑问」一步——学生为 1–3 个本轮概念各写一个疑问，确认后记入概念页 `Open Questions`；写不出如实记「本轮无」，AI 不代拟
+- 出题（`skills/exam-prep/SKILL.md`、`commands/exam-prep.md`）：每套 5–8 题必含 1–2 道辨析题（似是而非的表述须能被已导入材料判定真伪，学生判断对错并注明依据出处）；新增「变式提问」节，同一概念至少换两个角度出题
+- 导入（`skills/wiki-ingest/SKILL.md`、`commands/ingest.md`）：末尾固定「候选连接确认」——AI 逐条列出候选连接并注明理由，声明候选非结论；学生确认后才登记 `connections-log.md`，未确认一律不登记
+- 复习（`skills/wiki-review/SKILL.md`、`commands/review.md`）：新增可选「讲解短文」输出环节——概念升到 `high` 后问一次，学生同意才写；正文以学生为主，AI 只编排其已确认的原话并标注来源，带上已登记连接，不改掌握度、不登记新连接
+- 体检（`skills/wiki-lint/SKILL.md`、`commands/lint.md`）：第 2 项发现孤岛概念时，报告末尾附「孤岛概念复习提示」，建议复习时用连接确认消除孤岛；体检不自动建链、不改掌握度
+- 版本同步：`VERSION`、`config.md`、`README.md`、`Home.md`、`wiki/index.md`、两个 HTML 页脚与 `brain_version`、`docs/升级指南.md`、`commands/upgrade.md` 均为 3.10
+
 ## v3.00 — 2026-12-05（清除全部教师与讲次痕迹；版本定版 3.00）
 
 **做了什么**
